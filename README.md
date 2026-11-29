@@ -19,10 +19,8 @@ Projeto de **UX/UI e Prototipagem no Figma**, desenvolvido na **Graduação Tecn
 
 | Tipo | Link |
 |------|------|
-| **Arquivo completo** (telas, componentes e Design System) | [COLE_AQUI_O_LINK_DO_ARQUIVO_FIGMA](COLE_AQUI_O_LINK_DO_ARQUIVO_FIGMA) |
-| **Protótipo navegável** (Present) | [COLE_AQUI_O_LINK_DO_PROTOTIPO_FIGMA](COLE_AQUI_O_LINK_DO_PROTOTIPO_FIGMA) |
-
-> Substitua os placeholders pelos links reais do arquivo e do modo Present no Figma antes da entrega final.
+| **Arquivo completo** (telas, componentes e Design System) | [Abrir no Figma](https://www.figma.com/design/o0CGlirxSXCl6Xb159gKLy/trilhaclara?node-id=2-2&t=AqPwfJdgpDOduCEA-1) |
+| **Protótipo navegável** (Present) | [Abrir protótipo](https://www.figma.com/proto/o0CGlirxSXCl6Xb159gKLy/trilhaclara?node-id=2-2) |
 
 ---
 
